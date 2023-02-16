@@ -1,3 +1,10 @@
+Aquí encontrarás las prácticas de laboratorio realizadas a lo largo del semestre.
+
+
+![image](https://user-images.githubusercontent.com/125594016/219454139-0225082e-69d9-4a45-b330-c5508e1f94af.png)
+
+
+# Práctica 1   Red e Interconexión
 Dentro de esta página se encuentra la documentación requerida de nuestra práctica 1 de laboratorio.
 
 El objetivo de esta práctica consistía en resolver el siguiente problema:
