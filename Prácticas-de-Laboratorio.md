@@ -27,9 +27,9 @@ También encontrará las referencias de investigación utilizadas, nuestras conc
 
 Los integrantes somos: 
 
-* Amira Karime Calvo Alam
-* Juan Diego Lemus Rey
-* Santiago Romero Bohada
+*** Amira Karime Calvo Alam**
+*** Juan Diego Lemus Rey**
+*** Santiago Romero Bohada**
 
 # Elementos de Red
 En esta 1er práctica utilizamos varios elementos de red.
@@ -64,3 +64,5 @@ Son ocho las funciones de la NIC:
 * Acceso al cable
 * Saludo
 * Transmisión y recepción
+
+#### 
