@@ -65,7 +65,7 @@ Son ocho las funciones de la NIC:
 * Saludo
 * Transmisión y recepción
 
-#### CABLEADO
+### CABLEADO
 La LAN debe tener un sistema de cableado que conecte las estaciones de trabajo individuales con los servidores de archivos y otros periféricos.  
 Cable De Par Trenzado No Apantallado: (UTP, Unshielded Twisted Pair) Más simple y empleado, sin ningún tipo de apantalla adicional y con una impedancia característica de 100 Ohmios. El conector más frecuente con el UTP es el RJ45, parecido al utilizado en teléfonos RJ11 (pero un poco mas grande), aunque también puede usarse otro (RJ11, DB25,DB11,etc), dependiendo del adaptador de red.  
 
