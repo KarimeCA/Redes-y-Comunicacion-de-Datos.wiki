@@ -68,11 +68,17 @@ El cable directo es un tipo de CAT5 con conectores RJ-45 en cada extremo y cada 
 #### Cobre Cross-Over
 Un cable cruzado es un tipo de CAT en el que un extremo tiene una configuración T568A y el otro extremo tiene una configuración T568B.  
 
+![image](https://user-images.githubusercontent.com/125594016/219829049-91191ea0-0658-47db-88a2-24272d64202f.png)
+
+
 ### Tarjeta de Interfaz de Red
 La definición de la tarjeta NIC es muy simple, pero ¿para qué sirve una tarjeta de red y cuál es su función?  
 Al funcionar como una interfaz en la capa[ TCP/IP], una tarjeta NIC puede transmitir señales en la capa física y paquetes de datos en la capa de red.  
 No importa en qué capa se encuentre el controlador de interfaz de red, este actúa como intermediario entre el ordenador/servidor y la red de datos.   Cuando un usuario solicita una página web, la tarjeta LAN obtiene datos del dispositivo del usuario y los envía al servidor en Internet, y luego recibe los datos requeridos de Internet para mostrárselos a los usuarios.  
 Hay bastante variedad de modelos, pero todos tienen en común que utilizan un slot PCI para conectarse al ordenador. Es el sistema más eficaz, pero también es el único que requiere una instalación física.
+
+![image](https://user-images.githubusercontent.com/125594016/219828960-73444e8e-2cae-451d-853e-3e32c28cae2c.png)
+
 
 ## Modelo
 En este caso utilizamos una red de tipo WLAN.
@@ -102,6 +108,7 @@ Para la arquitectura usamos las capas principales de una red, como lo son:
 
 La topología utilizada en esta práctica fue la de tipo: Estrella.
 
+![image](https://user-images.githubusercontent.com/125594016/219829025-2b291ee2-d248-4ea5-9c8e-fe4f8f32356b.png)
 
 Los nodos de la red están todos conectados a un nodo central.  
 
