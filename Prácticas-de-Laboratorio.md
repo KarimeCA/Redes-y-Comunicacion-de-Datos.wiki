@@ -55,5 +55,8 @@ En el software se encuentra el sistema operativo de red (Network Operating Syste
 
 ## Modelo
 
+## Servicios
+### Una ruta DNS
+### Un proyecto web en HTML
 
 
