@@ -159,15 +159,11 @@ La única diferencia entre WLAN y LAN, es el medio de transmisión. Mientras que
 Hoy en día es muy habitual hacer uso del estándar Wi-Fi 6, el cual incorpora muchas mejoras respecto a los anteriores para obtener la mejor experiencia de usuario posible, con Wi-FI 6 tendremos la tecnología OFDMA para subidividir el canal en canales más pequeños y poder exprimir al máximo el ancho de banda disponible, esto es ideal para puntos de acceso WiFi profesionales donde haya decenas de clientes conectados. También tenemos MU-MIMO, para enviar y recibir datos simultáneamente desde varios clientes WiFi a la vez, sin que tengamos que esperar un cierto tiempo o hasta que acaben los que ya están emitiendo.   
 Por último, no debemos olvidar el BSS Coloring para reducir interferencias, el Beamforming para focalizar la señal WiFI en los clientes, e incluso el Target Wake Time que nos permitirá ahorrar energía en los clientes WiFi, ideal para los dispositivos IoT.
 
-
-
-
-
-
-
-
-
-
 ## Desafíos
+
 Durante esta práctica tuvimos algunos retos que sobrepasar como lo fue al intentar usar un HomeWirelessRouter para asignar las IP mediante DHCP, pero no funcionó en ningun momento.  
 Lo que nos llevó a cambiar por IP estáticas pero tampoco estaba funcionando como era esperado, por lo que finalmente optamos por usar un Access Point y logramos asignar las IP por medio de DHCP, cumpliendo así el objetivo inicial.
+
+## Conclusiones
+
+En conclusión, esta practica de laboratorio nos ayudó mucho a aprender, comprender nuevos temas, y afianzar los temas explicados en clase. Aprendimos acerca del funcionamiento de una red LAN, en este caso WLAN, y de los dispositivos que permiten esto. Switches, Servidores, Access Points y el cableado, fueron las principales piezas de este rompecabezas que logramos decifrar con mucho empeño, y asi, entender por primera vez, como funciona realmente el internet.
