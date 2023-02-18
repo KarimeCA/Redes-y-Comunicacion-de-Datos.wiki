@@ -67,15 +67,17 @@ Hoy en día es muy habitual hacer uso del estándar Wi-Fi 6, el cual incorpora m
 Por último, no debemos olvidar el BSS Coloring para reducir interferencias, el Beamforming para focalizar la señal WiFI en los clientes, e incluso el Target Wake Time que nos permitirá ahorrar energía en los clientes WiFi, ideal para los dispositivos IoT.
 
 ### Cableado
-#### Cobre Straight-Through 
-#### Cobre Cross-Over
+#### Cobre Straight-Through: El cable directo es un tipo de CAT5 con conectores RJ-45 en cada extremo y cada uno tiene el mismo pin out.  
+#### Cobre Cross-Over: Un cable cruzado es un tipo de CAT en el que un extremo tiene una configuración T568A y el otro extremo tiene una configuración T568B.  
 
 ### Tarjeta de Interfaz de Red
-
+La definición de la tarjeta NIC es muy simple, pero ¿para qué sirve una tarjeta de red y cuál es su función?  
+Al funcionar como una interfaz en la capa[ TCP/IP], una tarjeta NIC puede transmitir señales en la capa física y paquetes de datos en la capa de red.  
+No importa en qué capa se encuentre el controlador de interfaz de red, este actúa como intermediario entre el ordenador/servidor y la red de datos.   Cuando un usuario solicita una página web, la tarjeta LAN obtiene datos del dispositivo del usuario y los envía al servidor en Internet, y luego recibe los datos requeridos de Internet para mostrárselos a los usuarios.  
+Hay bastante variedad de modelos, pero todos tienen en común que utilizan un slot PCI para conectarse al ordenador. Es el sistema más eficaz, pero también es el único que requiere una instalación física.
 
 ## Modelo
-
-En este caso utilizamos un modelo WAN para esta red.
+En este caso utilizamos una red de tipo WLAN.
 
 ## Servicios
 
@@ -95,4 +97,39 @@ Para la arquitectura usamos las capas principales de una red, como lo son:
 * Capa de sesión
 * Capa de presentación
 * Capa de aplicación
+
+## Topologías de Red
+
+La topología utilizada en esta práctica fue la de tipo: Estrella.
+
+
+Los nodos de la red están todos conectados a un nodo central.  
+
+Utilizado en particular por las redes Ethernet actuales en RJ45, ahora es la topología de la mayoría de las redes.  
+La función de este nodo central es garantizar la comunicación entre los distintos equipos de red.  
+
+El nodo central suele ser un switch (conmutador) o un hubs (concentrador), aunque hoy en día suele ponerse siempre un switch.  
+Las estaciones u ordenadores envían a este nodo central los datos que:
+
+* Si el nodo central es un hubs, envía los datos a todos los demás puertos de la red (concentrador)  
+* Si es un switch envía los datos solo al destinatario (conmutador).  
+
+Recuerda: un switch recibe un paquete, lo procesa para determinar su dirección de destino y lo reenvía a la dirección de destino revelada.  
+
+Lo importante es que para hablar con otra entidad u ordenador pasamos siempre por el equipo o nodo central.  
+El cable entre los diferentes nodos se denomina “pares trenzados” porque este cable que conecta las máquinas al switch generalmente comprende 4 pares de hilos trenzados y termina con conectores denominados RJ45.  
+
+Las ventajas de la red en estrella:  
+
+* fácil adición de posiciones.  
+* fácil localización de fallos.   
+* desconectar una conexión no paraliza el resto de la red.  
+* posible simplicidad del equipo a nivel de nodo: es el hub o switch el que es inteligente.  
+* posible evolución jerárquica del material. Puede moverse fácilmente un dispositivo en la red.  
+
+Los inconvenientes de la red en estrella:  
+
+* más cara que una red de topología de bus (compra del switch y tantos cables como nodos)  
+* Si el switch está defectuoso, toda la red está inactiva.  
+* uso de múltiples routers switch para poder comunicarse entre diferentes redes o computadoras.  
 
