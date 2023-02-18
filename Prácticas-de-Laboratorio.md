@@ -49,8 +49,8 @@ En el software se encuentra el sistema operativo de red (Network Operating Syste
 ### Access Point
 ### Wireless Connection (WLAN)
 ### Cableado
-#### * Cobre Straight-Through 
-#### * Cobre Cross-Over
+*#### Cobre Straight-Through 
+*#### Cobre Cross-Over
 ### Tarjeta de Interfaz de Red
 
 ## Modelo
