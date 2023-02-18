@@ -56,13 +56,17 @@ Los hay desde los más básicos de 5 puertos hasta 64 puertos. Se pueden conecta
 
 En la actualidad todas las placas base traen al menos una tarjeta Ethernet, pero en caso de no traerla (porque sea un equipo algo más antiguo o porque se nos haya estropeado), podemos instalar una tarjeta PCI Ethernet.  
 
+![image](https://user-images.githubusercontent.com/125594016/219828867-a2fa58a5-6a35-40a2-927f-ac6f8202e8bc.png)
+
 ### Access Point
 Los AP o WAP (Access point o Wireless Access point) También conocidos como puntos de acceso.  
 Son dispositivos para establecer una conexión inalámbrica entre equipos y pueden formar una red inalámbrica externa (local o internet) con la que interconectar dispositivos móviles o tarjetas de red inalámbricas. Esta red inalámbrica se llama WLAN (Wireless local área network) y se usan para reducir las conexiones cableadas.
 
 ### Cableado
-#### Cobre Straight-Through: El cable directo es un tipo de CAT5 con conectores RJ-45 en cada extremo y cada uno tiene el mismo pin out.  
-#### Cobre Cross-Over: Un cable cruzado es un tipo de CAT en el que un extremo tiene una configuración T568A y el otro extremo tiene una configuración T568B.  
+#### Cobre Straight-Through
+El cable directo es un tipo de CAT5 con conectores RJ-45 en cada extremo y cada uno tiene el mismo pin out.  
+#### Cobre Cross-Over
+Un cable cruzado es un tipo de CAT en el que un extremo tiene una configuración T568A y el otro extremo tiene una configuración T568B.  
 
 ### Tarjeta de Interfaz de Red
 La definición de la tarjeta NIC es muy simple, pero ¿para qué sirve una tarjeta de red y cuál es su función?  
@@ -91,6 +95,8 @@ Para la arquitectura usamos las capas principales de una red, como lo son:
 * Capa de sesión
 * Capa de presentación
 * Capa de aplicación
+
+![image](https://user-images.githubusercontent.com/125594016/219828810-64ab5897-837c-42fe-9493-9c954e83eef5.png)
 
 ## Topologías de Red
 
