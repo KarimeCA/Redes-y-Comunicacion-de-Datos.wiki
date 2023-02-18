@@ -53,4 +53,7 @@ En el software se encuentra el sistema operativo de red (Network Operating Syste
 #### Cobre
 ### Tarjeta de Interfaz de Red
 
+## Modelo
+
+
 
