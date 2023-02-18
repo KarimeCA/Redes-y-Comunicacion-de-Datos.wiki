@@ -60,12 +60,6 @@ En la actualidad todas las placas base traen al menos una tarjeta Ethernet, pero
 Los AP o WAP (Access point o Wireless Access point) También conocidos como puntos de acceso.  
 Son dispositivos para establecer una conexión inalámbrica entre equipos y pueden formar una red inalámbrica externa (local o internet) con la que interconectar dispositivos móviles o tarjetas de red inalámbricas. Esta red inalámbrica se llama WLAN (Wireless local área network) y se usan para reducir las conexiones cableadas.
 
-### Wireless Connection (WLAN)
-La única diferencia entre WLAN y LAN, es el medio de transmisión. Mientras que en la LAN hacemos uso de cables de par trenzado, o cables de fibra óptica, en la WLAN utilizamos el aire como medio de transmisión, es decir, hacemos uso de la tecnología Wi-Fi normalmente. En cuanto a los diferentes estándares que podremos utilizar en nuestros routers, actualmente hacemos uso de los estándares Wi-Fi 4, Wi-Fi 5, y si tu router es de última generación, es posible que utilice el nuevo estándar Wi-Fi 6. Dependiendo del equipo que tengamos, este podrá tener WLAN en una sola banda de frecuencias (normalmente 2.4GHz), podremos tener doble banda simultánea (2.4GHz y 5Ghz) e incluso podremos tener equipos con triple banda simultánea (2.4GHz, 5GHz con canales «bajos» y 5GHz con canales «altos»).  
-
-Hoy en día es muy habitual hacer uso del estándar Wi-Fi 6, el cual incorpora muchas mejoras respecto a los anteriores para obtener la mejor experiencia de usuario posible, con Wi-FI 6 tendremos la tecnología OFDMA para subidividir el canal en canales más pequeños y poder exprimir al máximo el ancho de banda disponible, esto es ideal para puntos de acceso WiFi profesionales donde haya decenas de clientes conectados. También tenemos MU-MIMO, para enviar y recibir datos simultáneamente desde varios clientes WiFi a la vez, sin que tengamos que esperar un cierto tiempo o hasta que acaben los que ya están emitiendo.   
-Por último, no debemos olvidar el BSS Coloring para reducir interferencias, el Beamforming para focalizar la señal WiFI en los clientes, e incluso el Target Wake Time que nos permitirá ahorrar energía en los clientes WiFi, ideal para los dispositivos IoT.
-
 ### Cableado
 #### Cobre Straight-Through: El cable directo es un tipo de CAT5 con conectores RJ-45 en cada extremo y cada uno tiene el mismo pin out.  
 #### Cobre Cross-Over: Un cable cruzado es un tipo de CAT en el que un extremo tiene una configuración T568A y el otro extremo tiene una configuración T568B.  
@@ -133,3 +127,12 @@ Los inconvenientes de la red en estrella:
 * Si el switch está defectuoso, toda la red está inactiva.  
 * uso de múltiples routers switch para poder comunicarse entre diferentes redes o computadoras.  
 
+## Tipos de Red
+
+En esta práctica hicimos uso de la red tipo WLAN. 
+
+### Wireless Connection (WLAN)
+La única diferencia entre WLAN y LAN, es el medio de transmisión. Mientras que en la LAN hacemos uso de cables de par trenzado, o cables de fibra óptica, en la WLAN utilizamos el aire como medio de transmisión, es decir, hacemos uso de la tecnología Wi-Fi normalmente. En cuanto a los diferentes estándares que podremos utilizar en nuestros routers, actualmente hacemos uso de los estándares Wi-Fi 4, Wi-Fi 5, y si tu router es de última generación, es posible que utilice el nuevo estándar Wi-Fi 6. Dependiendo del equipo que tengamos, este podrá tener WLAN en una sola banda de frecuencias (normalmente 2.4GHz), podremos tener doble banda simultánea (2.4GHz y 5Ghz) e incluso podremos tener equipos con triple banda simultánea (2.4GHz, 5GHz con canales «bajos» y 5GHz con canales «altos»).  
+
+Hoy en día es muy habitual hacer uso del estándar Wi-Fi 6, el cual incorpora muchas mejoras respecto a los anteriores para obtener la mejor experiencia de usuario posible, con Wi-FI 6 tendremos la tecnología OFDMA para subidividir el canal en canales más pequeños y poder exprimir al máximo el ancho de banda disponible, esto es ideal para puntos de acceso WiFi profesionales donde haya decenas de clientes conectados. También tenemos MU-MIMO, para enviar y recibir datos simultáneamente desde varios clientes WiFi a la vez, sin que tengamos que esperar un cierto tiempo o hasta que acaben los que ya están emitiendo.   
+Por último, no debemos olvidar el BSS Coloring para reducir interferencias, el Beamforming para focalizar la señal WiFI en los clientes, e incluso el Target Wake Time que nos permitirá ahorrar energía en los clientes WiFi, ideal para los dispositivos IoT.
