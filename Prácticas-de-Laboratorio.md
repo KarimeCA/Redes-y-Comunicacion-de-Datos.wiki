@@ -62,4 +62,15 @@ Para esta practica utilizamos los iguientes servicios:
 * Una ruta DNS
 * Un proyecto web en HTML
 
+## Arquitectura
+
+Para la arquitectura usamos las capas principales de una red, como lo son:
+
+* Capa Fisica
+* Capa de enlace de datos
+* Capa de red
+* Capa de transporte
+* Capa de sesión
+* Capa de presentación
+* Capa de aplicación
 
