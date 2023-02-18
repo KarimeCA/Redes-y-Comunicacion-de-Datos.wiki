@@ -90,6 +90,15 @@ Para esta practica utilizamos los siguientes servicios:
 * Una ruta DNS
 * Un proyecto web en HTML
 
+### DNS
+El sistema de nombres de dominio (DNS) es el directorio telefónico de Internet.  
+Las personas acceden a la información en línea a través de nombres de dominio como nytimes.com o espn.com. Los navegadores web interactúan mediante direcciones de Protocolo de Internet (IP). El DNS traduce los nombres de dominio a direcciones IP para que los navegadores puedan cargar los recursos de Internet.  
+
+Cada dispositivo conectado a Internet tiene una dirección IP única que otros equipos pueden usar para encontrarlo. Los servidores DNS suprimen la necesidad de que los humanos memoricen direcciones IP tales como 192.168.1.1 (en IPv4) o nuevas direcciones IP alfanuméricas más complejas, tales como 2400:cb00:2048:1::c629:d7a2 (en IPv6).  
+
+![image](https://user-images.githubusercontent.com/125594016/219829312-22dc7453-dff6-4801-9ebc-a5eeb700b3bd.png)
+
+
 ## Arquitectura
 
 Para la arquitectura usamos las capas principales de una red, como lo son:
@@ -149,3 +158,16 @@ La única diferencia entre WLAN y LAN, es el medio de transmisión. Mientras que
 
 Hoy en día es muy habitual hacer uso del estándar Wi-Fi 6, el cual incorpora muchas mejoras respecto a los anteriores para obtener la mejor experiencia de usuario posible, con Wi-FI 6 tendremos la tecnología OFDMA para subidividir el canal en canales más pequeños y poder exprimir al máximo el ancho de banda disponible, esto es ideal para puntos de acceso WiFi profesionales donde haya decenas de clientes conectados. También tenemos MU-MIMO, para enviar y recibir datos simultáneamente desde varios clientes WiFi a la vez, sin que tengamos que esperar un cierto tiempo o hasta que acaben los que ya están emitiendo.   
 Por último, no debemos olvidar el BSS Coloring para reducir interferencias, el Beamforming para focalizar la señal WiFI en los clientes, e incluso el Target Wake Time que nos permitirá ahorrar energía en los clientes WiFi, ideal para los dispositivos IoT.
+
+
+
+
+
+
+
+
+
+
+## Desafíos
+Durante esta práctica tuvimos algunos retos que sobrepasar como lo fue al intentar usar un HomeWirelessRouter para asignar las IP mediante DHCP, pero no funcionó en ningun momento.  
+Lo que nos llevó a cambiar por IP estáticas pero tampoco estaba funcionando como era esperado, por lo que finalmente optamos por usar un Access Point y logramos asignar las IP por medio de DHCP, cumpliendo así el objetivo inicial.
