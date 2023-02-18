@@ -81,7 +81,7 @@ Hay bastante variedad de modelos, pero todos tienen en común que utilizan un sl
 
 
 ## Modelo
-En este caso utilizamos una red de tipo WLAN, debido a que nuestra red se compone de un Wireless Router, el cual permite la conexión con los dispositivos de la casa y así mismo se conecta al Switch,
+En este caso utilizamos una red de tipo WLAN, debido a que nuestra red se compone de un Wireless Router, el cual permite la conexión con los dispositivos de la casa y así mismo se conecta al Switch que luego se conecta al internet y más. Es por esto que también pensar que es tipo de red WAN, debido a que no incluye las conexiones de solo la casa, sino que también abarca hasta el servidor del internet, y por esta razón ya no sería una red local, sino algo mucho mayor.
 
 ## Servicios
 
