@@ -169,4 +169,9 @@ Lo que nos llevó a cambiar por IP estáticas pero tampoco estaba funcionando co
 Podemos concluir que se necesitan diferentes protocolos en cada capa para que la comunicación de datos sea efectiva, también que cada elemento cumple su función específica y para tener una verdadera red interconectada son necesarios muchos dispositivos con funciones y servicios diversos que se complementan de formas y topologías distintas. Adicionalmente, esta práctica de laboratorio nos ayudó mucho a aprender, comprender nuevos temas, y afianzar los temas explicados en clase. Aprendimos acerca del funcionamiento de una red LAN, en este caso WLAN, y de los dispositivos que permiten esto. Switches, Servidores, Access Points y el cableado, fueron las principales piezas de este rompecabezas que logramos descifrar con mucho empeño, y así, entender por primera vez, como funciona realmente el internet.
 
 ## Referencias
-
+https://www.cloudflare.com/es-es/learning/ddos/glossary/open-systems-interconnection-model-osi/  
+https://sites.google.com/site/tecnocompu32/home/topologias-de-red  
+https://incuatro.com/redes-informaticas/  
+https://www.ymant.com/blog/que-es-un-ap-access-point-y-que-usos-y-modos-tiene/  
+https://www.redeszone.net/tutoriales/redes-cable/lan-wlan-que-es-caracteristicas/  
+https://www.guru99.com/difference-between-straight-through-crossover-cables.html#:~:text=Crossover-,Straight%2Dthrough%20cable%20is%20a%20type%20of%20CAT5%20with%20RJ,cable%20formats%20for%20network%20cables.  
