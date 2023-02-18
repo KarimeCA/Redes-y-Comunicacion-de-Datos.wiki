@@ -45,19 +45,39 @@ En el software se encuentra el sistema operativo de red (Network Operating Syste
 ## Elementos de Red
 
 ### Servidores
+Son aquellas computadoras capaces de compartir sus recursos con otros.  
+Los recursos compartidos pueden incluir impresoras, unidades de disco, CD-ROM, directorios en disco duro e incluso archivos individuales.
+Algunos de ellos son: servidor de discos, servidor de archivos, servidor de archivos distribuido, 
+servidores de archivos dedicados y no dedicados, servidor de terminales, servidor de impresoras, servidor de discos compactos, servidor web y servidor de correo.  
+
 ### Switch
+El switch no tiene configuración (salvo los switch configurables, que sólo se suelen utilizar en grandes redes).  
+Los hay desde los más básicos de 5 puertos hasta 64 puertos. Se pueden conectar varios switch dentro de una red. Para ello suelen traer un puerto específico. Pero evidentemente necesitamos algo donde conectar nuestros cables de red, y ese algo son las tarjetas Ethernet.  
+
+En la actualidad todas las placas base traen al menos una tarjeta Ethernet, pero en caso de no traerla (porque sea un equipo algo más antiguo o porque se nos haya estropeado), podemos instalar una tarjeta PCI Ethernet.  
+
 ### Access Point
+Los AP o WAP (Access point o Wireless Access point) También conocidos como puntos de acceso.  
+Son dispositivos para establecer una conexión inalámbrica entre equipos y pueden formar una red inalámbrica externa (local o internet) con la que interconectar dispositivos móviles o tarjetas de red inalámbricas. Esta red inalámbrica se llama WLAN (Wireless local área network) y se usan para reducir las conexiones cableadas.
+
 ### Wireless Connection (WLAN)
+La única diferencia entre WLAN y LAN, es el medio de transmisión. Mientras que en la LAN hacemos uso de cables de par trenzado, o cables de fibra óptica, en la WLAN utilizamos el aire como medio de transmisión, es decir, hacemos uso de la tecnología Wi-Fi normalmente. En cuanto a los diferentes estándares que podremos utilizar en nuestros routers, actualmente hacemos uso de los estándares Wi-Fi 4, Wi-Fi 5, y si tu router es de última generación, es posible que utilice el nuevo estándar Wi-Fi 6. Dependiendo del equipo que tengamos, este podrá tener WLAN en una sola banda de frecuencias (normalmente 2.4GHz), podremos tener doble banda simultánea (2.4GHz y 5Ghz) e incluso podremos tener equipos con triple banda simultánea (2.4GHz, 5GHz con canales «bajos» y 5GHz con canales «altos»).  
+
+Hoy en día es muy habitual hacer uso del estándar Wi-Fi 6, el cual incorpora muchas mejoras respecto a los anteriores para obtener la mejor experiencia de usuario posible, con Wi-FI 6 tendremos la tecnología OFDMA para subidividir el canal en canales más pequeños y poder exprimir al máximo el ancho de banda disponible, esto es ideal para puntos de acceso WiFi profesionales donde haya decenas de clientes conectados. También tenemos MU-MIMO, para enviar y recibir datos simultáneamente desde varios clientes WiFi a la vez, sin que tengamos que esperar un cierto tiempo o hasta que acaben los que ya están emitiendo.   
+Por último, no debemos olvidar el BSS Coloring para reducir interferencias, el Beamforming para focalizar la señal WiFI en los clientes, e incluso el Target Wake Time que nos permitirá ahorrar energía en los clientes WiFi, ideal para los dispositivos IoT.
+
 ### Cableado
 #### Cobre Straight-Through 
 #### Cobre Cross-Over
+
 ### Tarjeta de Interfaz de Red
+
 
 ## Modelo
 
 ## Servicios
 
-Para esta practica utilizamos los iguientes servicios:
+Para esta practica utilizamos los siguientes servicios:
 
 * Una ruta DNS
 * Un proyecto web en HTML
@@ -66,7 +86,7 @@ Para esta practica utilizamos los iguientes servicios:
 
 Para la arquitectura usamos las capas principales de una red, como lo son:
 
-* Capa Fisica
+* Capa Física
 * Capa de enlace de datos
 * Capa de red
 * Capa de transporte
