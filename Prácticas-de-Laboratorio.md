@@ -75,6 +75,8 @@ Por último, no debemos olvidar el BSS Coloring para reducir interferencias, el 
 
 ## Modelo
 
+En este caso utilizamos un modelo WAN para esta red
+
 ## Servicios
 
 Para esta practica utilizamos los siguientes servicios:
