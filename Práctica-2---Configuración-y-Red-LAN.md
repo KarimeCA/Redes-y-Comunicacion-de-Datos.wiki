@@ -2,7 +2,7 @@
 Para el desarrollo de esta práctica, comenzamos con la construcción de la topología propuesta dentro del documento de instrucciones de la práctica.
 La topología queda de la siguiente forma: 
 
-![image](https://user-images.githubusercontent.com/125594016/230123799-aeab55cf-bcfb-4aa7-9b13-5fbe455dd226.png)
+![image](https://user-images.githubusercontent.com/125594016/230133494-14a5ee20-506f-4760-bb62-97b22a2c92c9.png)
 
 Después se procedió a realizar la configuración básica de los Switch, como del Router, utilizando los pasos a seguir vistos en clase.  
 ![image](https://user-images.githubusercontent.com/125594016/230126580-ac12b615-53cb-4341-aa3c-13c0826a2c47.png)
