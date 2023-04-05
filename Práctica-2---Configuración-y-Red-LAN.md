@@ -48,6 +48,11 @@ Para la creación y configuración de las VLANs, se utilizaron los siguientes co
 <br>
 **Respuesta:** Para esto utilizamos el comando "ipconfig" en cada uno de los PCs para verificar que esten bien las direcciones.
 ![](https://user-images.githubusercontent.com/101849042/230223667-c36aec0b-ffb5-48cf-a2a0-6fd51aa89f2d.png)
+![](https://user-images.githubusercontent.com/101849042/230224065-7f7fd7a9-5bab-48fd-a0d4-d31458594251.png)
+![](https://user-images.githubusercontent.com/101849042/230224082-023545b6-5b03-4b79-94d6-257b60b0d024.png)
+![](https://user-images.githubusercontent.com/101849042/230224093-1eb13b44-7a86-46c0-baea-6b5d73a9521e.png)
+![](https://user-images.githubusercontent.com/101849042/230224104-520c8ea4-2a89-4f1d-ae9c-68373c514c5b.png)
+![](https://user-images.githubusercontent.com/101849042/230224120-c971d38c-6b85-4fda-80e3-bfe89caa2dd0.png)
 
 # 4. Retos   presentados   durante   el   desarrollo   de   la   práctica
 
