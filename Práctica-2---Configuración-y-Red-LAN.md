@@ -17,6 +17,15 @@ Se crearon las VLANs necesarias acorde al procedimiento visto en clase, además 
 
 # 2. Resultados de configuración y verificación de  funcionamiento  de  la  topología
 
+Al construir la topología y posteriormente la configuración básica de los Switch y Router, a continuación podemos observar el cambio de hostname así como las VLANs agregadas a los puertos físicos.  
+Switch 1:  
+![image](https://user-images.githubusercontent.com/125594016/230134175-371faf88-de02-47f6-accd-f55831c85830.png)  
+
+Switch 2:  
+![image](https://user-images.githubusercontent.com/125594016/230134273-70ec7cbd-122a-4adf-9e96-21e455df9fee.png)  
+
+Switch 3:  
+![image](https://user-images.githubusercontent.com/125594016/230134360-91d8cee7-b25e-431e-bbd8-91612105ce6b.png)
 
 
 # 3. Respuestas a  las  preguntas  formuladas  en  la  sección  de procedimiento
