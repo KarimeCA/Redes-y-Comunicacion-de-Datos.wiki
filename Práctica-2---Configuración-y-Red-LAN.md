@@ -45,13 +45,14 @@ Para la creación y configuración de las VLANs, se utilizaron los siguientes co
 
 # 3. Respuestas a  las  preguntas  formuladas  en  la  sección  de procedimiento
 **3.1.** Verifique que se haya asignado correctamente las direcciones IP a cada una de las interfaces NIC de los PCs. ¿Qué comando TCP/IP debe utilizar? Capture la verificación realizada.
-
+<br>
 **Respuesta:** Para esto utilizamos el comando "ip config" en cada uno de los PCs para verificar que esten bien las direcciones.
 
 # 4. Retos   presentados   durante   el   desarrollo   de   la   práctica
 
 Durante la práctica, tuvimos que afrontar distintos retos como lo fue la comunicación  de equipo, para resolver un problema en conjunto.
 También tuvimos que repasar las notas de clase acerca de la configuración básica de Cisco Packet Tracer.
+<br>
 A la hora de realizar las configuraciones de la creación y configuración de las VLANs, tuvimos que revisar en un par de ocasiones los comandos y pasos correctos a seguir 
 
 # 5. Conclusiones y Recomendaciones
