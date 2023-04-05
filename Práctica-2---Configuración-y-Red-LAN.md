@@ -53,6 +53,7 @@ Para la creación y configuración de las VLANs, se utilizaron los siguientes co
 ![](https://user-images.githubusercontent.com/101849042/230224093-1eb13b44-7a86-46c0-baea-6b5d73a9521e.png)
 ![](https://user-images.githubusercontent.com/101849042/230224104-520c8ea4-2a89-4f1d-ae9c-68373c514c5b.png)
 ![](https://user-images.githubusercontent.com/101849042/230224120-c971d38c-6b85-4fda-80e3-bfe89caa2dd0.png)
+<br>
 **3.2.** Verifique  que  se  hayan  creado  y  configurado  correctamente  las  VLANs.  ¿Qué  comando  CISCO  debe utilizar? Capture la verificación realizada.
 <br>
 **Respuesta:**
