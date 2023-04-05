@@ -52,7 +52,6 @@ Para la creación y configuración de las VLANs, se utilizaron los siguientes co
 
 Durante la práctica, tuvimos que afrontar distintos retos como lo fue la comunicación  de equipo, para resolver un problema en conjunto.
 También tuvimos que repasar las notas de clase acerca de la configuración básica de Cisco Packet Tracer.
-<br>
-A la hora de realizar las configuraciones de la creación y configuración de las VLANs, tuvimos que revisar en un par de ocasiones los comandos y pasos correctos a seguir 
+A la hora de realizar las configuraciones de la creación y configuración de las VLANs, tuvimos que revisar en un par de ocasiones los comandos y pasos correctos a seguir y 
 
 # 5. Conclusiones y Recomendaciones
