@@ -46,7 +46,7 @@ Para la creación y configuración de las VLANs, se utilizaron los siguientes co
 # 3. Respuestas a  las  preguntas  formuladas  en  la  sección  de procedimiento
 **3.1.** Verifique que se haya asignado correctamente las direcciones IP a cada una de las interfaces NIC de los PCs. ¿Qué comando TCP/IP debe utilizar? Capture la verificación realizada.
 <br>
-**Respuesta:** Para esto utilizamos el comando "ip config" en cada uno de los PCs para verificar que esten bien las direcciones.
+**Respuesta:** Para esto utilizamos el comando "ipconfig" en cada uno de los PCs para verificar que esten bien las direcciones.
 
 # 4. Retos   presentados   durante   el   desarrollo   de   la   práctica
 
