@@ -17,7 +17,7 @@ Se crearon las VLANs necesarias acorde al procedimiento visto en clase, además 
 
 # 2. Resultados de configuración y verificación de  funcionamiento  de  la  topología
 
-Al construir la topología y posteriormente la configuración básica de los Switch y Router, a continuación podemos observar el cambio de hostname así como las VLANs agregadas a los puertos físicos.  
+Al construir la topología y posteriormente la configuración básica de los Switch y Router, a continuación podemos observar el cambio de hostname así como las VLANs asignadas a los puertos físicos.  
 Switch 1:  
 ![image](https://user-images.githubusercontent.com/125594016/230134175-371faf88-de02-47f6-accd-f55831c85830.png)  
 
@@ -26,6 +26,21 @@ Switch 2:
 
 Switch 3:  
 ![image](https://user-images.githubusercontent.com/125594016/230134360-91d8cee7-b25e-431e-bbd8-91612105ce6b.png)
+
+Al realizar la asignación de direcciones IP con respecto a la tabla antes mencionada, obtuvimos las siguientes evidencias de que las asignaciones se realizaron correctamente.
+
+![image](https://user-images.githubusercontent.com/125594016/230137574-9cafefdc-c78c-4206-a4a1-256c26fa8fef.png)  
+![image](https://user-images.githubusercontent.com/125594016/230137615-b17359ed-d206-460b-be48-955a899debf4.png)  
+![image](https://user-images.githubusercontent.com/125594016/230137660-50df9ce1-e043-4528-965b-2509b41d9126.png)  
+![image](https://user-images.githubusercontent.com/125594016/230137688-b3b78940-7515-48eb-8764-ec75ac6e7794.png)  
+![image](https://user-images.githubusercontent.com/125594016/230137732-f2ce58f7-4d79-4e9e-822f-667c2bf50790.png)  
+![image](https://user-images.githubusercontent.com/125594016/230137780-e14dd275-d06c-4e16-aafc-107dd78874ae.png)  
+
+
+Para la creación y configuración de las VLANs, se utilizaron los siguientes comandos: 
+
+![image](https://user-images.githubusercontent.com/125594016/230135529-4afda561-8cb8-49b2-b2da-18b5b0493a0d.png)  
+![image](https://user-images.githubusercontent.com/125594016/230135592-fee023cc-7be2-4de0-a192-70d82ae83c10.png)
 
 
 # 3. Respuestas a  las  preguntas  formuladas  en  la  sección  de procedimiento
