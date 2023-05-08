@@ -7,6 +7,22 @@ Para iniciar con la práctica, montamos la topología fisica en Cisco Packet Tra
 Después continuamos con el cálculo de las direcciones IP reemplazando las X por 5 o sumandolo, ya que ese es el numero asignado a nuestro grupo. La IP quedó:  
 128.15.0.0 255.255.0.0  
 Tambien salvamos los ceros de la red original y miramos cuales cumplían con los requisitos dados por la practica (VLAN 20, 35 y 40 requieren 950 clientes cada una y para las VLAN 55, 99 requieren 254 clientes.  
+Para las que requieren 950 clientes utiizamos el /22 y para las que requieren 254 clientes el /24.  
+Con este numero de hosts obtenemos el rango de estas subredes:  
+
+![image](https://user-images.githubusercontent.com/125594016/236840824-de7ce7c6-edcd-462f-bfa4-f020c701d95b.png)  
+
+Con esto asignamos los nombres y puertos correspondientes.  
+
+Ahora con las datos obtenidos generamos la siguiente tabla:  
+![image](https://user-images.githubusercontent.com/125594016/236841621-8435d7da-17db-4182-b111-59e712b03522.png)  
+
+Continuamos con la configuracion de los switches y la verificación de la correcta asignación de IPs. (Se utiliza el comando ipconfig).  
+Para hacerlo debemos ir a desktop y luego al command prompt.  
+En las siguientes imagenes podemos apreciar la verificación de cada una de las asignaciones IPs.  
+
+![image](https://user-images.githubusercontent.com/125594016/236845429-28a1302c-a7cc-4e7e-ab50-a516209ef110.png)
+
 
   
 
