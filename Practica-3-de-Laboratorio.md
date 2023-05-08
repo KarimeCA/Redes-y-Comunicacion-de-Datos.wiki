@@ -44,4 +44,6 @@ La demostración de esto, puede encontrarlo en el siguiente video que grabamos p
 
 
 ## Desafíos presentados y conclusiones
+El desafío mas importante que presentamos a lo largo del desarrollo de esta práctica, fue configurar las subinterfaces del router, lo cual solucionamos trabajando en equipo y también consultando con otros compañeros su perspectiva acerca del problema.  
+
 Podemos concluir que se necesitan de diversos cálculos y procedimientos para poder asignar de manera efectiva y concisa una red VLAN, como lo son, por ejemplo, el procedimiento de salvar 0s y 1s, el subneteo. Adicionalmente, esta práctica de laboratorio nos ayudó mucho a aprender, comprender nuevos temas, y afianzar los temas explicados en clase. Aprendimos acerca de la creación y el funcionamiento de una red VLAN, el subneteo.
