@@ -23,8 +23,25 @@ En las siguientes imagenes podemos apreciar la verificación de cada una de las 
 
 ![image](https://user-images.githubusercontent.com/125594016/236845429-28a1302c-a7cc-4e7e-ab50-a516209ef110.png)
 
+A continuación creamos las VLANs:  
+![image](https://user-images.githubusercontent.com/125594016/236847620-daf6e35b-1440-434d-a4c4-0547b70d9c4d.png)  
 
-  
+Verificamos que se hayan creado y configurado correctamente las VLANs, realizando pruebas de ping con el envío de pauquetes y comuniacion entre VLANs.
 
-## Desafios presentados y conclusiones
+Después, configuramos la comunicación interVLANs en la topología de red.  
+Con los siguientes datos:  
+Router>enable  
+Password: cisco  
+Router#config t  
+Router(config)#interface FastEthernet0/0.20  
+
+Para cada VLAN (20, 35, 40, 55, 99) son 5 subinterfaces  
+
+Finalmente verificamos la conectividad entre las PCs pertenecientes a la misma VLAN.  
+La demostración de esto, puede encontrarlo en el siguiente video que grabamos para la práctica:  
+
+[Laboratorio #3. Comprobación de Ping.](https://youtu.be/c7Mnwctt-pE)  
+
+
+## Desafíos presentados y conclusiones
 Podemos concluir que se necesitan de diversos cálculos y procedimientos para poder asignar de manera efectiva y concisa una red VLAN, como lo son, por ejemplo, el procedimiento de salvar 0s y 1s, el subneteo. Adicionalmente, esta práctica de laboratorio nos ayudó mucho a aprender, comprender nuevos temas, y afianzar los temas explicados en clase. Aprendimos acerca de la creación y el funcionamiento de una red VLAN, el subneteo.
