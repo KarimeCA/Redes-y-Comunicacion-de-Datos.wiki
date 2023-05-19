@@ -15,11 +15,21 @@ A continuación le asignamos una IP a todos y cada uno de los dispositivos, para
 
 ![image](https://github.com/KarimeCA/Redes-y-Comunicacion-de-Datos/assets/125594016/681916f1-3605-4cce-af1b-f2c540c72893)
 
+Acto seguido configuramos el default gateway y comprobamos la comunicacion entre diferentes VLANs.
+
+![image](https://github.com/KarimeCA/Redes-y-Comunicacion-de-Datos/assets/125594016/fc5f3982-3dac-4211-8b75-a6638d413c0a)  
+
+Hicimos la configuración del DNS server (Domain Name System) y del web server, para poder crear y acceder a la página jsk.net por medio del protocolo HTTP.  
+
 
 
 # Conclusiones
 
 Podemos concluir que se necesitan diferentes protocolos y configuraciones para que una red de trafico de datos pueda ser efectiva, la creación de VLANs, servidores, y la utilización de los diversos protocolos y mecanismos que existen, son parte fundamental e importante de lo que aprendimos a lo largo del semestre y aplicamos en este proyecto. Es por esto que este proyecto y todo el curso en general, nos ayudó mucho a aprender y comprender nuevos temas, ademas de afianzar los temas explicados en clase y fuera de ella. 
+
+# Retos Presentados
+
+A lo largo del desarrollo de este proyecto presentamos un reto en especifico en el que no pudimos configurar el router a la Wide Access Network (WAN), por lo que lo que únicamente estaban funcionando correctamente las LANs.
 
 
 # Referencias
