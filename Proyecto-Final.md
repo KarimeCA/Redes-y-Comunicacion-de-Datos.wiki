@@ -7,3 +7,9 @@ Para iniciar con la práctica, montamos la topología fisica en Cisco Packet Tra
 * WAN (enlace serial y Cloud): 11.130.7.0/24.  
 * LAN de Servidores: 209.175.55.0/24.  
 * LAN de Mi casa “inteligente”: 192.168.5.1/16.
+
+
+# Referencias
+
+* Cisco Packet Tracer Essentials
+● Juan M. Aranda. Cisco Switch - Basic configuration. Slides. Disponible en OneNote.
