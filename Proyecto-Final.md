@@ -11,5 +11,5 @@ Para iniciar con la práctica, montamos la topología fisica en Cisco Packet Tra
 
 # Referencias
 
-* Cisco Packet Tracer Essentials
+* Cisco Packet Tracer Essentials  
 ● Juan M. Aranda. Cisco Switch - Basic configuration. Slides. Disponible en OneNote.
