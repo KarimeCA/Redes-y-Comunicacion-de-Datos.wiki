@@ -8,6 +8,9 @@ Para iniciar con el proyecto, montamos la topología fisica en Cisco Packet Trac
 * LAN de Servidores: 209.175.55.0/24.  
 * LAN de Mi casa “inteligente”: 192.168.5.1/16.
 
+#Conclusiones
+
+
 
 # Referencias
 
