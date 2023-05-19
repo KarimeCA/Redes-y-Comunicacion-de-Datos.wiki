@@ -2,7 +2,7 @@ Este proyecto final busca que el estudiante ponga en práctica todos los concept
 
 # Procedimiento
 
-Para iniciar con la práctica, montamos la topología fisica en Cisco Packet Tracer. Utilizamos los modelos de Switch Cisco Serie 2960 y Roter Cisco 2811. Después continuamos con el cálculo de las direcciones IP reemplazando las X por 5 o sumandolo, ya que ese es el numero asignado a nuestro grupo. La IP quedó:
+Para iniciar con el proyecto, montamos la topología fisica en Cisco Packet Tracer. Después continuamos con el cálculo de las direcciones IP reemplazando las X por 5 o sumandolo, ya que ese es el numero asignado a nuestro grupo. La IP quedó:
 * Red Campus: 128.15.0.0 255.255.0.0  
 * WAN (enlace serial y Cloud): 11.130.7.0/24.  
 * LAN de Servidores: 209.175.55.0/24.  
