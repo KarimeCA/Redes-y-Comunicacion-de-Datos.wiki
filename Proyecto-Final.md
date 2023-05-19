@@ -10,6 +10,7 @@ Para iniciar con el proyecto, montamos la topología fisica en Cisco Packet Trac
 
 # Conclusiones
 
+Podemos concluir que se necesitan diferentes protocolos y configuraciones para que una red de trafico de datos pueda ser efectiva, la creación de VLANs, servidores, y la utilización de los diversos protocolos y mecanismos que existen, son parte fundamental e importante de lo que aprendimos a lo largo del semestre y aplicamos en este proyecto. Es por esto que este proyecto y todo el curso en general, nos ayudó mucho a aprender y comprender nuevos temas, ademas de afianzar los temas explicados en clase y fuera de ella. 
 
 
 # Referencias
